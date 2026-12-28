@@ -1,6 +1,6 @@
 # Retail Sales Analysis
 
-For this project, I explored retail sales data to understand which categories, regions, products and customers contribute most to revenue and profit. I used **Excel, PostgreSQL and Power BI** to take the analysis from raw data to business findings.
+For this project, I explored retail sales data to understand which categories, regions, products and customers contribute most to revenue and profit. I used **Excel, PostgreSQL and Power BI** to take the analysis from raw data to business findings. Image shown below is the part of dashboard.
 
 <img width="1672" height="938" alt="image" src="https://github.com/user-attachments/assets/8cbe384b-2acf-4e6e-89dc-a4139f669ccc" />
 
