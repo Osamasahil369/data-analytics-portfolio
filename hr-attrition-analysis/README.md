@@ -1,6 +1,10 @@
 # HR Attrition Analysis
 
-For this project, I explored employee headcount, salary, attendance and exits to understand workforce patterns and where attrition is higher. I used **Excel, PostgreSQL and Power BI** to clean, analyse and present the data.
+For this project, I explored employee headcount, salary, attendance and exits to understand workforce patterns and where attrition is higher. I used **Excel, PostgreSQL and Power BI** to clean, analyse and present the data. Image shown below is the part of dashboard.
+
+<img width="1926" height="1016" alt="image" src="https://github.com/user-attachments/assets/77ede267-7584-4ba4-804e-069b2ec51f35" />
+
+<img width="1926" height="1052" alt="image" src="https://github.com/user-attachments/assets/3ceab40b-936d-443a-92f6-5a8e82f35a06" />
 
 ## Dataset
 
