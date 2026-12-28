@@ -1,28 +1,44 @@
-# Data Analytics Portfolio
+# Hi, I'm Osama Sahil 👋
 
-Hi, I'm Osama. This repository brings together three business-focused analytics projects built with Excel, PostgreSQL and Power BI. Each project starts with a business question, documents the analysis, and ends with findings and practical recommendations.
+I'm building my skills in data analytics and enjoy turning raw data into clear findings that can support better business decisions.
 
-## Projects
+This repository is where I bring together three end-to-end practice projects using **Excel, PostgreSQL and Power BI**. Across these projects, I worked through data cleaning, analysis, SQL querying, dashboard creation and communicating the findings.
 
-### 1. [Retail Sales Analysis](retail-sales-analysis/)
-Explore category, regional, product and customer performance to understand revenue and profitability.
+## My projects
 
-### 2. [Airline Operations Analysis](airline-operations-analysis/)
-Investigate on-time performance, departure delays, cancellations, aircraft performance and route operations.
+### 1. Retail Sales Analysis
+Analysed sales, revenue, profit, product categories, regions and customer performance to understand what is driving business results.
 
-### 3. [HR Attrition Analysis](hr-attrition-analysis/)
-Explore workforce composition, salary, attendance and employee attrition to identify patterns and possible actions.
+[Explore the Retail Sales project →](retail-sales-analysis/)
 
-## Tools used
-- **Excel** — data cleaning, lookups, formulas and summaries
-- **PostgreSQL** — table design, joins, aggregations, subqueries, CTEs and window functions
-- **Power BI** — dashboards, data modelling and DAX measures
+### 2. Airline Operations Analysis
+Explored flight performance, cancellations, departure delays, routes and operational patterns to identify areas that may need attention.
 
-## Repository structure
-Each project has its own README and separate folders for the Excel workbook, SQL queries, Power BI file and PDF report.
+[Explore the Airline Operations project →](airline-operations-analysis/)
 
-## Data disclaimer
-All three project summaries identify their datasets as practice data. Findings are portfolio demonstrations, not claims about real companies or organisations.
+### 3. HR Attrition Analysis
+Looked at employee headcount, attendance, salary and attrition patterns to understand where employee exits are more common.
 
-## Contact
-GitHub: [@Osamasahil369](https://github.com/Osamasahil369)
+[Explore the HR Attrition project →](hr-attrition-analysis/)
+
+## Tools and skills
+
+- **Excel:** data cleaning, lookups, formulas and summaries
+- **PostgreSQL:** joins, aggregations, subqueries, CTEs and window functions
+- **Power BI:** data modelling, DAX measures and interactive dashboards
+- **Analysis:** identifying patterns, interpreting results and presenting practical recommendations
+
+## About the dashboard screenshots
+
+The dashboard screenshots shared in this portfolio are **selected previews from the projects**, not every page or every visual available in the dashboards. Each Power BI project contains a multi-page dashboard, so the screenshots are intended to give a quick look at some of the analysis.
+
+## A note about the data
+
+These are practice projects built for learning and portfolio demonstration. The datasets and findings do not represent actual businesses, airlines or employers.
+
+## Let's connect
+
+- **LinkedIn:** [Osama Sahil](https://www.linkedin.com/in/osama-sahil-3bab33288/)
+- **GitHub:** [@Osamasahil369](https://github.com/Osamasahil369)
+
+Thanks for taking a look. I'm learning, improving and adding to this portfolio as I go.
