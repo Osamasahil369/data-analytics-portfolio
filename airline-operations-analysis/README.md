@@ -2,6 +2,10 @@
 
 In this project, I analysed flight operations to understand on-time performance, departure delays, cancellations and passenger load factor. I used **Excel, PostgreSQL and Power BI** to explore the data and highlight operational patterns. A flight is treated as delayed when it departs more than 15 minutes after its scheduled departure.
 
+<img width="1666" height="938" alt="image" src="https://github.com/user-attachments/assets/5a121be8-da50-47e2-ab7d-6669d1c8f45c" />
+
+<img width="1644" height="942" alt="image" src="https://github.com/user-attachments/assets/997c2242-d272-4753-89b8-1189528ebc83" />
+
 ## Dataset
 
 The practice data contains 5,000 flights, 5,000 passenger records and 2,723 delay records, covering January to October 2026.
